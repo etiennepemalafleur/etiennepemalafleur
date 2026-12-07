@@ -62,7 +62,7 @@ And lately into language and forensic statistics:
   data against deliberate controls, and an honest look at why it's a screening tool,
   not a fraud detector.
 - **[Slang Half-Life](https://github.com/etiennepemalafleur/slang-half-life)** *(its own
-  repo, with a [live dashboard](https://galacticchill.github.io/slang-half-life/))*
+  repo, with a [live dashboard](https://etiennepemalafleur.github.io/slang-half-life/))*
   — how long does a slang term live? Ten years of Wiktionary lookups for 77 terms,
   survival analysis of their half-lives, and 10,000 Urban Dictionary definitions.
   Slang *feels* like it's dying faster, but the evidence is weak; what holds up
